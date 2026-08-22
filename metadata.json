@@ -1,0 +1,6 @@
+{
+  "name": "Yo Te Apoyo - Psicología & Acompañamiento",
+  "description": "Plataforma de psicología clínica y acompañamiento neurodivergente (TEA/EA) en La Serena y online en todo Chile por Daniela Romero Katalinic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
