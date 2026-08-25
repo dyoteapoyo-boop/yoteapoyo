@@ -795,11 +795,10 @@ export default function HomePage() {
                   {/* Main Portrait Frame */}
                   <div className="relative rounded-3xl overflow-hidden bg-[#FAF8F5] border-2 border-[#F3ECE3] shadow-md aspect-[4/5]">
                     <Image
-                      src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1000&q=85"
+                      src="/daniela-romero.jpg"
                       alt="Daniela Romero Katalinic - Psicóloga Clínica"
                       fill
                       className="object-cover object-top"
-                      referrerPolicy="no-referrer"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#3D342F]/75 via-transparent to-transparent" />
 
